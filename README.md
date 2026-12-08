@@ -1,5 +1,5 @@
 <!-- Animated Wave Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=P.%20Varalakshmi&fontSize=44&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Java%2C%20Spring%20Boot%20%26%20React&descAlignY=58&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=190&section=header&text=P.%20Varalakshmi&fontSize=44&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Java%2C%20Spring%20Boot%20%26%20React&descAlignY=58&descSize=18" alt="Header Banner" />
 
 <!-- Dynamic Typing Tagline -->
 <p align="center">
@@ -54,6 +54,7 @@
       </p>
       <p>Modern, responsive restaurant web application showcasing interactive menus, food gallery, specials, and table booking UI.</p>
       <p align="center">
+        <a href="https://resturent-website-ifia-9k9511lw0-pvaralakshms-projects.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel" alt="Live Demo" /></a>
         <a href="https://github.com/pvaralakshm/Resturent-Website"><img src="https://img.shields.io/badge/Code-GitHub-2F81F7?style=for-the-badge&logo=github" alt="Source Code" /></a>
       </p>
     </td>
@@ -101,4 +102,4 @@
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=100&section=footer" alt="Footer Banner" />

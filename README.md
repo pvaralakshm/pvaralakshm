@@ -21,30 +21,40 @@
 
 ---
 
-### 🚀 Featured Full-Stack Projects (With Live Demos)
+### 🚀 Featured Projects
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33.3%" valign="top">
       <h3 align="center">🎓 Campusly Student Management</h3>
       <p align="center">
-        <code>React</code> • <code>Spring Boot</code> • <code>MySQL</code> • <code>REST API</code>
+        <code>React</code> • <code>Spring Boot</code> • <code>MySQL</code>
       </p>
-      <p>Full-stack student administration dashboard featuring CRUD operations, instant search, demo mode, and a Spring Boot + MySQL backend.</p>
+      <p>Student administration dashboard with CRUD operations, instant search, demo mode, and a Spring Boot REST API.</p>
       <p align="center">
         <a href="https://student-management-frontend-nine-nu.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel" alt="Live Demo" /></a>
-        <a href="https://github.com/pvaralakshm/Student-Management"><img src="https://img.shields.io/badge/Source_Code-GitHub-2F81F7?style=for-the-badge&logo=github" alt="Source Code" /></a>
+        <a href="https://github.com/pvaralakshm/Student-Management"><img src="https://img.shields.io/badge/Code-GitHub-2F81F7?style=for-the-badge&logo=github" alt="Source Code" /></a>
       </p>
     </td>
-    <td width="50%" valign="top">
+    <td width="33.3%" valign="top">
       <h3 align="center">📚 Bookwise Library Management</h3>
       <p align="center">
         <code>Java</code> • <code>Spring Boot</code> • <code>React</code> • <code>JWT</code>
       </p>
-      <p>Complete library circulation system with book catalogs, student records, issue/return workflows, overdue fine calculation, and JWT authentication.</p>
+      <p>Library circulation platform with book catalogs, student records, issue/return workflows, fine calculation, and JWT auth.</p>
       <p align="center">
         <a href="https://library-management-system-kappa-three.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel" alt="Live Demo" /></a>
-        <a href="https://github.com/pvaralakshm/Library-Management-System"><img src="https://img.shields.io/badge/Source_Code-GitHub-2F81F7?style=for-the-badge&logo=github" alt="Source Code" /></a>
+        <a href="https://github.com/pvaralakshm/Library-Management-System"><img src="https://img.shields.io/badge/Code-GitHub-2F81F7?style=for-the-badge&logo=github" alt="Source Code" /></a>
+      </p>
+    </td>
+    <td width="33.3%" valign="top">
+      <h3 align="center">🍽️ Restaurant Website</h3>
+      <p align="center">
+        <code>HTML5</code> • <code>CSS3</code> • <code>JavaScript</code> • <code>Responsive UI</code>
+      </p>
+      <p>Modern, responsive restaurant web application showcasing interactive menus, food gallery, specials, and table booking UI.</p>
+      <p align="center">
+        <a href="https://github.com/pvaralakshm/Resturent-Website"><img src="https://img.shields.io/badge/Code-GitHub-2F81F7?style=for-the-badge&logo=github" alt="Source Code" /></a>
       </p>
     </td>
   </tr>
@@ -56,14 +66,6 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,react,js,html,css,mysql,maven,docker,git,github,vercel,vscode" alt="Tech Stack" />
-</p>
-
----
-
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=pvaralakshm&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
 </p>
 
 ---
